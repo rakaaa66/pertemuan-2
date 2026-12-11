@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Raka Dwi Susilo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    
+    <h1>Raka Dwi Susilo</h1>
+    <p>Mahasiswa Sistem Informasi, Universitas Ahmad Dahlan</p>
+    <nav><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+  </header>
+  <main>
+    <section>
+      <h2>Form Kontak</h2>
+      <form id="form-kontak">
+        <label for="nama">Nama</label>
+        <input type="text" id="nama" name="nama" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="telp">Nomor telepon</label>
+        <input type="tel" id="telp" name="telp">
+        <label for="tanggal">Tanggal ingin dihubungi</label>
+        <input type="date" id="tanggal" name="tanggal">
+        <fieldset>
+          <legend>Balas melalui</legend>
+          <label><input type="radio" name="balas" value="email" checked> Email</label>
+          <label><input type="radio" name="balas" value="telepon"> Telepon</label>
+        </fieldset>
+        <label for="subjek">Subjek</label>
+        <select id="subjek" name="subjek" required>
+          <option value="">Pilih subjek</option>
+          <option>Perkuliahan</option>
+          <option>Kolaborasi proyek</option>
+          <option>Lainnya</option>
+        </select>
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" rows="5" required></textarea>
+        <label><input type="checkbox" required> Data yang saya isi sudah benar</label>
+        <button type="submit">Kirim pesan</button>
+        <p><output id="status"></output></p>
+      </form>
+    </section>
+    <section>
+      <h2>Media Sosial</h2>
+      <ul>
+        <li><a href="https://github.com/rakaaa66" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://instagram.com/rakaaa.ds" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Lokasi Kampus</h2>
+      <iframe src="https://www.google.com/maps?q=Universitas+Ahmad+Dahlan+Kampus+4+Yogyakarta&amp;output=embed" title="Peta UAD Kampus 4" loading="lazy"></iframe>
+    </section>
+    <script>
+      document.getElementById("form-kontak").addEventListener("submit", function (e) {
+        e.preventDefault();
+        document.getElementById("status").textContent = "Isian valid. Ini form demo, jadi pesan tidak benar-benar terkirim.";
+      });
+    </script>
+  </main>
+  <footer>
+    <p><small>&copy; 2026 Raka Dwi Susilo</small></p>
+  </footer>
+</body>
+</html>

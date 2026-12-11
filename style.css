@@ -1,0 +1,271 @@
+:root {
+  color-scheme: light;
+  --latar: #f1f4f6;
+  --kartu: #ffffff;
+  --teks: #26313b;
+  --redup: #64727f;
+  --navy: #293f55;
+  --tautan: #365d7a;
+  --emas: #ad7936;
+  --garis: #d8e0e6;
+  --fokus: #d29b45;
+  --bayangan: 0 2px 8px rgb(38 49 59 / 6%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --latar: #171c22;
+    --kartu: #212a33;
+    --teks: #e7ebef;
+    --redup: #aeb9c3;
+    --navy: #22374a;
+    --tautan: #a8c8df;
+    --emas: #e0b36e;
+    --garis: #3a4651;
+    --fokus: #edc36f;
+    --bayangan: 0 2px 8px rgb(0 0 0 / 18%);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--latar);
+  color: var(--teks);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header,
+footer {
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+header {
+  background: var(--navy);
+  border-bottom: 4px solid var(--emas);
+  color: #f4f6f8;
+}
+
+header h1 {
+  margin: 0.5rem 0 0;
+  color: inherit;
+}
+
+header p {
+  margin: 0.25rem 0 1rem;
+  color: #d4dfe8;
+}
+
+.foto {
+  border: 3px solid rgb(255 255 255 / 75%);
+  border-radius: 50%;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  color: #f4f6f8;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: #f0c77e;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+main {
+  flex: 1;
+  width: min(100% - 2rem, 48rem);
+  margin: 1.5rem auto;
+}
+
+section {
+  margin-bottom: 1.25rem;
+  padding: 0.75rem 1.25rem 1.25rem;
+  border: 1px solid var(--garis);
+  border-radius: 10px;
+  background: var(--kartu);
+  box-shadow: var(--bayangan);
+}
+
+h1,
+h2,
+a {
+  color: var(--tautan);
+}
+
+header h1,
+nav a {
+  color: #f4f6f8;
+}
+
+h2 {
+  margin: -0.75rem -1.25rem 1rem;
+  padding: 0.5rem 1.25rem;
+  border-radius: 9px 9px 0 0;
+  background: var(--navy);
+  color: #ffffff;
+}
+
+h3 {
+  margin-bottom: 0.25rem;
+} 
+
+a:hover {
+  color: var(--emas);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--fokus);
+  outline-offset: 2px;
+}
+
+a[aria-current="page"] {
+  font-weight: 700;
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd {
+  margin-bottom: 0.5rem;
+}
+
+.geser {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  margin-bottom: 0.5rem;
+  color: var(--redup);
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border: 1px solid var(--garis);
+  text-align: left;
+}
+
+th {
+  background: var(--latar);
+}
+
+.galeri {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+}
+
+figcaption {
+  margin-top: 0.35rem;
+  color: var(--redup);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.galeri img {
+  border-radius: 6px;
+}
+
+iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 6px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+input:not([type="radio"], [type="checkbox"]),
+select,
+textarea,
+button {
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--garis);
+  border-radius: 5px;
+  font: inherit;
+}
+
+input:not([type="radio"], [type="checkbox"]),
+select,
+textarea {
+  background: var(--kartu);
+  color: var(--teks);
+}
+
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0.5rem 0;
+  border: 1px solid var(--garis);
+  border-radius: 5px;
+}
+
+button {
+  margin-top: 0.5rem;
+  background: var(--navy);
+  color: #f4f6f8;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--tautan);
+}
+
+footer {
+  margin-top: auto;
+  border-top: 1px solid var(--garis);
+  color: var(--redup);
+}
+
+footer p {
+  margin: 0;
+}
